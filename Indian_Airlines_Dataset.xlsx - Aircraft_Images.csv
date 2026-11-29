@@ -1,0 +1,6 @@
+Airline,Airline_Code,Aircraft_Display_Name,Aircraft_Image_URL,Image_Alt_Text
+Air India,AI,Air India Boeing 787-8 Dreamliner,https://datacliq.in/images/air-india.png,Air India Boeing 787 aircraft
+SpiceJet,SG,SpiceJet Boeing 737-800,https://datacliq.in/images/spicejet.png,SpiceJet Boeing 737 aircraft
+Akasa Air,QP,Akasa Air Boeing 737 MAX 8,https://datacliq.in/images/akasa-air.png,Akasa Air Boeing 737 MAX 8 aircraft
+Star Air,S5,Star Air Embraer ERJ-145,https://datacliq.in/images/star-air.png,Star Air Embraer aircraft
+IndiGo,6E,IndiGo Airbus A320neo,https://datacliq.in/images/indigo.png,Star Air Embraer aircraft
